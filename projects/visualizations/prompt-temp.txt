@@ -1,0 +1,69 @@
+CRITICAL: The background color MUST be EXACTLY #121212 -- not black (#000000), not near-black, not dark gray, not #1a1a1a, not #0d0d0d. The EXACT hex value #121212. This is non-negotiable.
+
+Excalidraw-style sketch on a completely plain dark background -- EXACTLY #121212, no texture, no paper grain, no noise. The background must be perfectly clean, flat, and uniform #121212 everywhere. Not darker, not lighter -- exactly #121212 like Excalidraw dark mode.
+
+Text and linework are the hand-drawn elements: all text is messy but legible hand-scrawled handwriting in white (#f8f9fa) with uneven letter sizes and slight tilts -- like someone wrote it fast with a thick white felt-tip marker on a dark surface. Lines and shape outlines are VERY wobbly and imperfect -- visibly shaky, not smooth at all. Corners of rectangles don't quite meet. This should look like a real person drew the outlines and wrote the text by hand, NOT like a computer generated it.
+
+Shape fills are SOLID and FLAT -- exactly like Excalidraw default fill in dark mode. Clean, even, uniform muted color inside each shape. No hatching, no cross-hatching, no pencil shading, no marker texture, no highlighter streaks, no uneven coverage. Just a flat solid color fill, the way Excalidraw renders it. Each shape border color is a lighter version of its fill -- muted blue fill (#1e3a5f) with light blue border (#74b9ff), muted amber fill (#5c4813) with warm yellow border (#ffec99), muted green fill (#1e4d2b) with light green border (#8ce99a), muted red fill (#5c1a1a) with coral border (#ff8787), muted purple fill (#3b2d6b) with light purple border (#b197fc). Borders are 2-3px thick with wobbly hand-drawn outlines.
+
+Arrows are hand-drawn with visible wobble and curve, like someone drew them freehand. Arrowheads are rough triangles, slightly lopsided. Arrows are light gray (#dee2e6) or match the border color of shapes they connect.
+
+Color palette (dark mode fills): muted blue (#1e3a5f), muted amber (#5c4813), muted green (#1e4d2b), muted red (#5c1a1a), muted purple (#3b2d6b). Color palette (dark mode borders/labels): light blue (#74b9ff), warm yellow (#ffec99), light green (#8ce99a), coral (#ff8787), light purple (#b197fc). All text is white (#f8f9fa). Background is ALWAYS exactly #121212 -- this exact hex value, no variation.
+
+People are very simple stick figures -- just a circle head and stick body, drawn with wobbly white lines. AI robots have a wobbly round head with two uneven dot eyes and a crooked little antenna, drawn in white. Documents have a folded corner. Gears represent automation. All icons are simple wobbly white line drawings, not detailed or cartoonish.
+
+Layout is clean and spacious with generous dark space. Visual hierarchy is clear -- title is largest, labels are short (max 3 words each). The overall feel is like authentic Excalidraw in dark mode -- messy hand-drawn white text and wobbly outlines, but with clean solid flat muted color fills inside shapes. Like a dark whiteboard sketch.
+
+Do NOT include: realistic photos, gradients, drop shadows, 3D effects, corporate clip art, stock imagery, white or light backgrounds, textured backgrounds, hatching, cross-hatching, pencil shading, marker texture on fills. REMINDER: background must be EXACTLY #121212.
+
+BRAND LOGO PLACEMENT: The reference image contains the Claude logo (an orange starburst/sparkle shape). This logo MUST appear EXACTLY as it looks in the reference image -- pixel-perfect, clean, not redrawn or sketched. Place it INSIDE a diagram element where it fits naturally -- on a computer screen, in the corner of a shape, or as an icon within a box. It should feel like a subtle branded detail woven into the sketch content itself (like a logo on a laptop sticker or displayed on a monitor). Do NOT place it floating in the corner of the overall image like a watermark. Do NOT redraw, sketch, or modify the logo in any way.
+
+STYLE REFERENCE: Match the hand-drawn Excalidraw aesthetic but make it EVEN MORE rough and sketchy. More wobble on outlines and text, more imperfection. But keep shape fills SOLID and FLAT like Excalidraw -- no hatching, no shading, no texture on fills.
+
+Diagram concept: Claude Code Commands
+
+Layout: Hub and Spoke -- a central element in the middle with five command elements radiating outward in a roughly circular arrangement, connected by wobbly arrows from center to each spoke.
+
+CENTER ELEMENT:
+- A large muted purple (#3b2d6b) rough rounded rectangle with solid flat muted purple fill and light purple (#b197fc) wobbly border, positioned dead center of the image
+- Inside: a wobbly-drawn computer terminal/CLI screen sketch in white lines. On the terminal screen, display the Claude logo (the exact orange starburst from the reference image, pixel-perfect and clean) as if it is the app running in the terminal
+- Hand-scrawled label below the icon: "Claude Code" in white (#f8f9fa) messy handwriting
+
+TOP-LEFT SPOKE (10 o clock position):
+- A muted blue (#1e3a5f) rough rounded rectangle with solid flat muted blue fill and light blue (#74b9ff) wobbly border
+- Inside: a wobbly-drawn compress/shrink icon (two arrows pointing inward) in light blue lines
+- Hand-scrawled label: "/compact" in white (#f8f9fa) messy handwriting, bold and prominent
+- Smaller hand-scrawled annotation below: "Free Space" in light blue (#74b9ff) messy handwriting
+- Wobbly light gray (#dee2e6) arrow from center to this element
+
+TOP-RIGHT SPOKE (2 o clock position):
+- A muted amber (#5c4813) rough rounded rectangle with solid flat muted amber fill and warm yellow (#ffec99) wobbly border
+- Inside: a wobbly-drawn document with folded corner icon in warm yellow lines
+- Hand-scrawled label: "/context" in white (#f8f9fa) messy handwriting, bold and prominent
+- Smaller hand-scrawled annotation below: "Set Context" in warm yellow (#ffec99) messy handwriting
+- Wobbly light gray (#dee2e6) arrow from center to this element
+
+RIGHT SPOKE (4 o clock position):
+- A muted green (#1e4d2b) rough rounded rectangle with solid flat muted green fill and light green (#8ce99a) wobbly border
+- Inside: a wobbly-drawn horizontal status bar sketch with small dots/indicators in light green lines
+- Hand-scrawled label: "/status-line" in white (#f8f9fa) messy handwriting, bold and prominent
+- Smaller hand-scrawled annotation below: "Config Display" in light green (#8ce99a) messy handwriting
+- Wobbly light gray (#dee2e6) arrow from center to this element
+
+BOTTOM-LEFT SPOKE (8 o clock position):
+- A muted red (#5c1a1a) rough rounded rectangle with solid flat muted red fill and coral (#ff8787) wobbly border
+- Inside: a wobbly-drawn speech bubble with three dots icon in coral lines
+- Hand-scrawled label: "/btw" in white (#f8f9fa) messy handwriting, bold and prominent
+- Smaller hand-scrawled annotation below: "Quick Note" in coral (#ff8787) messy handwriting
+- Wobbly light gray (#dee2e6) arrow from center to this element
+
+BOTTOM SPOKE (6 o clock position):
+- A muted purple (#3b2d6b) rough rounded rectangle with solid flat muted purple fill and light purple (#b197fc) wobbly border
+- Inside: a wobbly-drawn magnifying glass with sparkles/stars icon in light purple lines
+- Hand-scrawled label: "/insights" in white (#f8f9fa) messy handwriting, bold and prominent
+- Smaller hand-scrawled annotation below: "View Insights" in light purple (#b197fc) messy handwriting
+- Wobbly light gray (#dee2e6) arrow from center to this element
+
+Title at very top center, large and bold hand-scrawled text with the SAME messy handwriting style as all other text -- wobbly, uneven letter sizes, slight tilts, like written fast with a thick white felt-tip marker. The title must NOT look clean, typed, or computer-generated. It is just bigger and bolder than other text, but equally hand-drawn: "Claude Code Commands"
+
+The overall feel should be organized but hand-drawn -- like a developer sketched out the commands on a dark whiteboard during a presentation. Each command card should feel like a distinct feature being showcased.
